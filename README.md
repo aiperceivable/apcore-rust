@@ -1,3 +1,18 @@
+> [!WARNING]
+> **This repository is no longer maintained.**
+>
+> The `apcore` Rust SDK has been migrated and consolidated into the **[apstack/apcore](https://github.com/apstack/apcore)** monorepo (under [`rust/`](https://github.com/apstack/apcore/tree/main/rust)). All development, releases, issue tracking, and security fixes now happen there.
+>
+> This repository is kept for historical reference only and will not receive further updates, bug fixes, security patches, or releases. Please open all issues, discussions, and pull requests in the new repository.
+>
+> - **New repository:** [apstack/apcore](https://github.com/apstack/apcore)
+> - **Package location:** [`rust/`](https://github.com/apstack/apcore/tree/main/rust) — installation is unchanged: `cargo add apcore`
+> - **Documentation:** [apcore.apstack.org](https://apcore.apstack.org/)
+>
+> No API or code changes are required to migrate. Point your dependency, CI, and remote URLs at the new repository.
+
+---
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/aiperceivable/apcore/main/apcore-logo.svg" alt="apcore logo" width="200"/>
 </div>
